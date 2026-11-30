@@ -1,1 +1,12 @@
+# Java compiled files
+*.class
+
+# Eclipse generated files
 /bin/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE metadata (nếu không muốn chia sẻ cấu hình Eclipse)
+.metadata/
